@@ -329,7 +329,7 @@ const promoActivities = [
 const output = `const CATEGORIES = ${JSON.stringify(Object.keys(CATEGORIES_CONFIG))};
 
 const DASHBOARD_DATA = {
-  updateTime: '2027-01-01',
+  updateTime: '2027-01-02',
   promoActivities: ${JSON.stringify(promoActivities, null, 2)},
   promoProducts: {
     today: ${JSON.stringify(generated.promoToday)},
